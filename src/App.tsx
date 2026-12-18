@@ -539,7 +539,9 @@ export function App() {
               <div className="flex items-center gap-2">
                 <h1 className="font-extrabold text-sm sm:text-lg tracking-tight text-amber-100 truncate-vn">
                   {/* Lệnh 025: có "Tên họ" trong Cài đặt thì ghi "… HỌ <TÊN HỌ>" như bản họ dùng. */}
-                GIA PHẢ DÒNG TỘC HỌ HÀ THẾ
+              {store.settings.ten_ho?.trim()
+  ? `GIA PHẢ DÒNG TỘC HỌ ${store.settings.ten_ho.trim().toLocaleUpperCase('vi-VN')}`
+  : 'GIA PHẢ DÒNG TỘC'}
                 </h1>
                 {/* Realtime Connection Pill */}
                 <span
